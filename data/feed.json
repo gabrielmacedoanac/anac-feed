@@ -6,11 +6,11 @@
   "@type": "Dataset",
   "name": "Anac Feed",
   "description": "Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)",
-  "identifier": "urn:uuid:anac-feed-9a6f2394-9e25-4de0-be58-6663fe5dc819",
+  "identifier": "urn:uuid:anac-feed-54bd3713-3b30-4a5b-813c-a2cc5729647e",
   "url": "https://www.gov.br/anac/pt-br/noticias",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "dateCreated": "2026-11-30T21:10:34.604Z",
-  "dateModified": "2026-11-30T21:10:34.604Z",
+  "dateCreated": "2026-12-01T15:42:51.348Z",
+  "dateModified": "2026-12-01T15:42:51.348Z",
   "publisher": {
     "@type": "Organization",
     "name": "Agência Nacional de Aviação Civil (Anac)",
@@ -21,10 +21,7 @@
     "name": "Assessoria de Comunicação Social (ASCOM) - Anac",
     "url": "https://www.gov.br/anac"
   },
-  "temporalCoverage": {
-    "startDate": "2026-07-17T15:52:00.000Z",
-    "endDate": "2026-11-24T12:28:00.000Z"
-  },
+  "temporalCoverage": {},
   "distribution": [
     {
       "@type": "DataDownload",
@@ -32,166 +29,5 @@
       "contentUrl": "./feed.json"
     }
   ],
-  "items": [
-    {
-      "@type": "Legislation",
-      "name": "IS 21-004I",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-21-004",
-      "datePublished": "2026-11-24T12:28:00.000Z",
-      "description": "Aprovação de Grandes Modificações e de Dados Técnicos para Grandes Alterações em aeronaves com marcas brasileiras, ou que venham a ter marcas brasileiras",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "IS 183-006A",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-183-006",
-      "datePublished": "2026-11-24T11:01:00.000Z",
-      "description": "Credenciamento de pessoa jurídica para aplicação de exame teórico de proficiência técnica destinado a profissionais da aviação civil",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "IS 21-005C",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-21-005",
-      "datePublished": "2026-11-17T11:08:00.000Z",
-      "description": "Informações sobre procedimentos para aprovação de artigos aeronáuticos para aplicação em aeronaves, motores e hélices",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 766, 16/11/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-766",
-      "datePublished": "2026-11-16T00:00:00.000Z",
-      "description": "Altera a Decisão nº 533, de 7 de junho de 2022",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RESOLUÇÃO Nº 820, 16/11/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-820",
-      "datePublished": "2026-11-16T00:00:00.000Z",
-      "description": "Dispõe sobre o monitoramento, o reporte, a verificação e a fiscalização do cumprimento da meta regulatória anual de redução das emissões de gases de efeito estufa relativas às operações aéreas domésticas, no âmbito do Programa Nacional de Combustível Sustentável de Aviação - ProBioQAV",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "IS 175-005F",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-175-005",
-      "datePublished": "2026-11-04T11:22:00.000Z",
-      "description": "Orientações para os procedimentos de Notificação de Ocorrências com Artigos Perigosos (NOAP) e de Notificação de Condições Latentes com Artigos Perigosos (NOCLAP)",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "IS 107-001N",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-107-001n",
-      "datePublished": "2026-10-29T10:59:00.000Z",
-      "description": "Segurança da aviação contra atos de interferência ilícita - operador de aeródromo",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 764, 29/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-764",
-      "datePublished": "2026-10-29T00:00:00.000Z",
-      "description": "Defere pedido de prorrogação de validade de treinamentos, exames e habilitações, em favor da Brasil Vida Táxi Aéreo Ltda.",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "IS 183-002J",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-183-002",
-      "datePublished": "2026-10-28T15:36:00.000Z",
-      "description": "Processo de credenciamento de pessoa física na SAR e orientações de atuação para os profissionais credenciados",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "IS 153-001C",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-153-001",
-      "datePublished": "2026-10-28T15:03:00.000Z",
-      "description": "Critérios de movimentação no solo",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 763, 26/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-763",
-      "datePublished": "2026-10-26T00:00:00.000Z",
-      "description": "Aprova revisão extraordinária do Contrato de Concessão do Aeroporto Internacional de Fortaleza, localizado em Fortaleza (CE)",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RESOLUÇÃO Nº 819, 23/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-819",
-      "datePublished": "2026-10-23T00:00:00.000Z",
-      "description": "Altera a Resolução nº 813, de 23 de setembro de 2026",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RBAC 21 EMD 16",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21-emd-15",
-      "datePublished": "2026-10-22T12:28:00.000Z",
-      "description": "Certificação de produto e artigo aeronáuticos",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RBAC 21 EMD 16",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21",
-      "datePublished": "2026-10-22T12:24:00.000Z",
-      "description": "Certificação de produto e artigo aeronáuticos",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 762, 22/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-762",
-      "datePublished": "2026-10-22T00:00:00.000Z",
-      "description": "Altera o Edital do Leilão nº 01/2026",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RESOLUÇÃO Nº 818, 19/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-818",
-      "datePublished": "2026-10-19T00:00:00.000Z",
-      "description": "Aprova a Emenda nº 16 ao RBAC nº 21 e altera a Resolução nº 785, de 15 de dezembro de 2025",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 761, 19/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-761",
-      "datePublished": "2026-10-19T00:00:00.000Z",
-      "description": "Aprova revisão extraordinária do Contrato de Concessão do Aeroporto Internacional de Porto Alegre, localizado em localizado em Porto Alegre (RS)",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 758, 13/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-758",
-      "datePublished": "2026-10-13T00:00:00.000Z",
-      "description": "Defere pedido de isenção temporária de cumprimento dos requisitos de que trata o parágrafo 133.1(b) do RBAC nº 133, em favor da Ecocopter S.A.",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 759, 13/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-759",
-      "datePublished": "2026-10-13T00:00:00.000Z",
-      "description": "Altera a Decisão nº 533, de 7 de junho de 2022",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "IS 91-017A",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-91.017",
-      "datePublished": "2026-07-17T15:52:00.000Z",
-      "description": "Procedimentos aceitáveis para determinação do nível adequado de serviço de prevenção, salvamento e combate a incêndio em aeródromos civis",
-      "type": "legislação"
-    }
-  ]
+  "items": []
 }
