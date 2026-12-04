@@ -6,11 +6,11 @@
   "@type": "Dataset",
   "name": "Anac Feed",
   "description": "Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)",
-  "identifier": "urn:uuid:anac-feed-d16b96b3-d3e5-4bde-ab1d-2c86e60b434d",
+  "identifier": "urn:uuid:anac-feed-d59d8f24-9c46-42cd-a691-184506ed94eb",
   "url": "https://www.gov.br/anac/pt-br/noticias",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "dateCreated": "2026-12-04T10:14:23.345Z",
-  "dateModified": "2026-12-04T10:14:23.345Z",
+  "dateCreated": "2026-12-04T20:41:26.606Z",
+  "dateModified": "2026-12-04T20:41:26.606Z",
   "publisher": {
     "@type": "Organization",
     "name": "Agência Nacional de Aviação Civil (Anac)",
@@ -23,7 +23,7 @@
   },
   "temporalCoverage": {
     "startDate": "2026-07-17T15:52:00.000Z",
-    "endDate": "2026-11-24T12:28:00.000Z"
+    "endDate": "2026-12-04T11:23:00.000Z"
   },
   "distribution": [
     {
@@ -33,6 +33,22 @@
     }
   ],
   "items": [
+    {
+      "@type": "Legislation",
+      "name": "RBAC 21 EMD 16",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21-emd-15",
+      "datePublished": "2026-12-04T11:23:00.000Z",
+      "description": "Certificação de produto e artigo aeronáuticos",
+      "type": "legislação"
+    },
+    {
+      "@type": "Legislation",
+      "name": "RBAC 21 EMD 16",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21",
+      "datePublished": "2026-12-04T10:58:00.000Z",
+      "description": "Certificação de produto e artigo aeronáuticos",
+      "type": "legislação"
+    },
     {
       "@type": "Legislation",
       "name": "IS 21-004I",
@@ -127,22 +143,6 @@
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-819",
       "datePublished": "2026-10-23T00:00:00.000Z",
       "description": "Altera a Resolução nº 813, de 23 de setembro de 2026",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RBAC 21 EMD 16",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21-emd-15",
-      "datePublished": "2026-10-22T12:28:00.000Z",
-      "description": "Certificação de produto e artigo aeronáuticos",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RBAC 21 EMD 16",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21",
-      "datePublished": "2026-10-22T12:24:00.000Z",
-      "description": "Certificação de produto e artigo aeronáuticos",
       "type": "legislação"
     },
     {
