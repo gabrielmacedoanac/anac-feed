@@ -6,11 +6,11 @@
   "@type": "Dataset",
   "name": "Anac Feed",
   "description": "Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)",
-  "identifier": "urn:uuid:anac-feed-dea0dfbe-6a83-4239-9d65-405285b2d3d1",
+  "identifier": "urn:uuid:anac-feed-b0bca36e-05a7-4fd2-80b1-0b5debb5f4f1",
   "url": "https://www.gov.br/anac/pt-br/noticias",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "dateCreated": "2026-12-08T10:44:25.041Z",
-  "dateModified": "2026-12-08T10:44:25.041Z",
+  "dateCreated": "2026-12-08T23:29:18.231Z",
+  "dateModified": "2026-12-08T23:29:18.231Z",
   "publisher": {
     "@type": "Organization",
     "name": "Agência Nacional de Aviação Civil (Anac)",
@@ -23,7 +23,7 @@
   },
   "temporalCoverage": {
     "startDate": "2026-07-17T15:52:00.000Z",
-    "endDate": "2026-12-04T11:23:00.000Z"
+    "endDate": "2026-12-07T00:00:00.000Z"
   },
   "distribution": [
     {
@@ -33,6 +33,14 @@
     }
   ],
   "items": [
+    {
+      "@type": "Legislation",
+      "name": "RESOLUÇÃO INTERNA Nº 13, 07/12/2026",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucao-interna/2026/resolucao-interna-13",
+      "datePublished": "2026-12-07T00:00:00.000Z",
+      "description": "Estabelece critérios e procedimentos para a nomeação, designação, exoneração e dispensa de Cargos Comissionados Executivos - CCE e de Funções Comissionadas Executivas - FCE, no âmbito da ANAC",
+      "type": "legislação"
+    },
     {
       "@type": "Legislation",
       "name": "RBAC 21 EMD 16",
@@ -175,14 +183,6 @@
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-758",
       "datePublished": "2026-10-13T00:00:00.000Z",
       "description": "Defere pedido de isenção temporária de cumprimento dos requisitos de que trata o parágrafo 133.1(b) do RBAC nº 133, em favor da Ecocopter S.A.",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 759, 13/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-759",
-      "datePublished": "2026-10-13T00:00:00.000Z",
-      "description": "Altera a Decisão nº 533, de 7 de junho de 2022",
       "type": "legislação"
     },
     {

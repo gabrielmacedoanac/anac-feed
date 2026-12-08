@@ -4,13 +4,32 @@
   <subtitle>Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)</subtitle>
   <link href="https://www.gov.br/anac/pt-br/noticias/ultimas-noticias-1" rel="alternate"/>
   <link href="./atom.xml" rel="self"/>
-  <id>urn:uuid:anac-feed-dea0dfbe-6a83-4239-9d65-405285b2d3d1</id>
-  <updated>2026-12-04T11:23:00.000Z</updated>
+  <id>urn:uuid:anac-feed-b0bca36e-05a7-4fd2-80b1-0b5debb5f4f1</id>
+  <updated>2026-12-07T00:00:00.000Z</updated>
   <author>
     <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
     <uri>https://www.gov.br/anac</uri>
   </author>
   <rights>Dados abertos para uso público</rights>
+  
+  
+  <entry>
+    <title type="html">RESOLUÇÃO INTERNA Nº 13, 07/12/2026</title>
+    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucao-interna/2026/resolucao-interna-13" rel="alternate"/>
+    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucao-interna/2026/resolucao-interna-13</id>
+    <published>2026-12-07T00:00:00.000Z</published>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <author>
+      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
+    </author>
+    <summary type="html">Estabelece critérios e procedimentos para a nomeação, designação, exoneração e dispensa de Cargos Comissionados Executivos - CCE e de Funções Comissionadas Executivas - FCE, no âmbito da ANAC</summary>
+    <content type="html"><![CDATA[
+      <p>Estabelece critérios e procedimentos para a nomeação, designação, exoneração e dispensa de Cargos Comissionados Executivos - CCE e de Funções Comissionadas Executivas - FCE, no âmbito da ANAC</p>
+      
+    ]]></content>
+    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
+    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
+  </entry>
   
   
   <entry>
@@ -348,25 +367,6 @@
     <summary type="html">Defere pedido de isenção temporária de cumprimento dos requisitos de que trata o parágrafo 133.1(b) do RBAC nº 133, em favor da Ecocopter S.A.</summary>
     <content type="html"><![CDATA[
       <p>Defere pedido de isenção temporária de cumprimento dos requisitos de que trata o parágrafo 133.1(b) do RBAC nº 133, em favor da Ecocopter S.A.</p>
-      
-    ]]></content>
-    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
-    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
-  </entry>
-  
-  
-  <entry>
-    <title type="html">DECISÃO Nº 759, 13/10/2026</title>
-    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-759" rel="alternate"/>
-    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-759</id>
-    <published>2026-10-13T00:00:00.000Z</published>
-    <updated>2026-10-13T00:00:00.000Z</updated>
-    <author>
-      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
-    </author>
-    <summary type="html">Altera a Decisão nº 533, de 7 de junho de 2022</summary>
-    <content type="html"><![CDATA[
-      <p>Altera a Decisão nº 533, de 7 de junho de 2022</p>
       
     ]]></content>
     <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
