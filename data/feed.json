@@ -6,11 +6,11 @@
   "@type": "Dataset",
   "name": "Anac Feed",
   "description": "Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)",
-  "identifier": "urn:uuid:anac-feed-028896f7-b784-4f87-9321-56e1658cd027",
+  "identifier": "urn:uuid:anac-feed-a3ce0784-a3c3-425f-a91c-52279fc0e1fd",
   "url": "https://www.gov.br/anac/pt-br/noticias",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "dateCreated": "2026-12-23T11:22:41.504Z",
-  "dateModified": "2026-12-23T11:22:41.504Z",
+  "dateCreated": "2026-12-23T18:57:33.839Z",
+  "dateModified": "2026-12-23T18:57:33.839Z",
   "publisher": {
     "@type": "Organization",
     "name": "Agência Nacional de Aviação Civil (Anac)",
@@ -23,7 +23,7 @@
   },
   "temporalCoverage": {
     "startDate": "2026-07-17T15:52:00.000Z",
-    "endDate": "2026-12-16T00:00:00.000Z"
+    "endDate": "2026-12-21T00:00:00.000Z"
   },
   "distribution": [
     {
@@ -33,6 +33,14 @@
     }
   ],
   "items": [
+    {
+      "@type": "Legislation",
+      "name": "DECISÃO Nº 768, 21/12/2026",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-768",
+      "datePublished": "2026-12-21T00:00:00.000Z",
+      "description": "Altera as Decisões nºs 670, de 27 de junho de 2024 e 660, de 21 de março de 2024",
+      "type": "legislação"
+    },
     {
       "@type": "Legislation",
       "name": "RESOLUÇÃO Nº 821, 16/12/2026",
@@ -175,14 +183,6 @@
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-762",
       "datePublished": "2026-10-22T00:00:00.000Z",
       "description": "Altera o Edital do Leilão nº 01/2026",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RESOLUÇÃO Nº 818, 19/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-818",
-      "datePublished": "2026-10-19T00:00:00.000Z",
-      "description": "Aprova a Emenda nº 16 ao RBAC nº 21 e altera a Resolução nº 785, de 15 de dezembro de 2025",
       "type": "legislação"
     },
     {

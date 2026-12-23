@@ -4,13 +4,32 @@
   <subtitle>Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)</subtitle>
   <link href="https://www.gov.br/anac/pt-br/noticias/ultimas-noticias-1" rel="alternate"/>
   <link href="./atom.xml" rel="self"/>
-  <id>urn:uuid:anac-feed-028896f7-b784-4f87-9321-56e1658cd027</id>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <id>urn:uuid:anac-feed-a3ce0784-a3c3-425f-a91c-52279fc0e1fd</id>
+  <updated>2026-12-21T00:00:00.000Z</updated>
   <author>
     <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
     <uri>https://www.gov.br/anac</uri>
   </author>
   <rights>Dados abertos para uso público</rights>
+  
+  
+  <entry>
+    <title type="html">DECISÃO Nº 768, 21/12/2026</title>
+    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-768" rel="alternate"/>
+    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-768</id>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <author>
+      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
+    </author>
+    <summary type="html">Altera as Decisões nºs 670, de 27 de junho de 2024 e 660, de 21 de março de 2024</summary>
+    <content type="html"><![CDATA[
+      <p>Altera as Decisões nºs 670, de 27 de junho de 2024 e 660, de 21 de março de 2024</p>
+      
+    ]]></content>
+    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
+    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
+  </entry>
   
   
   <entry>
@@ -348,25 +367,6 @@
     <summary type="html">Altera o Edital do Leilão nº 01/2026</summary>
     <content type="html"><![CDATA[
       <p>Altera o Edital do Leilão nº 01/2026</p>
-      
-    ]]></content>
-    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
-    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
-  </entry>
-  
-  
-  <entry>
-    <title type="html">RESOLUÇÃO Nº 818, 19/10/2026</title>
-    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-818" rel="alternate"/>
-    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-818</id>
-    <published>2026-10-19T00:00:00.000Z</published>
-    <updated>2026-10-19T00:00:00.000Z</updated>
-    <author>
-      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
-    </author>
-    <summary type="html">Aprova a Emenda nº 16 ao RBAC nº 21 e altera a Resolução nº 785, de 15 de dezembro de 2025</summary>
-    <content type="html"><![CDATA[
-      <p>Aprova a Emenda nº 16 ao RBAC nº 21 e altera a Resolução nº 785, de 15 de dezembro de 2025</p>
       
     ]]></content>
     <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>

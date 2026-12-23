@@ -5,10 +5,27 @@
     <link>https://www.gov.br/anac/pt-br/noticias/ultimas-noticias-1</link>
     <description>Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)</description>
     <language>pt-BR</language>
-    <pubDate>Wed, 23 Dec 2026 11:22:41 GMT</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 11:22:41 GMT</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 18:57:33 GMT</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:57:33 GMT</lastBuildDate>
     <generator>Deno Feed Generator</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    
+    
+    <item>
+      <title>DECISÃO Nº 768, 21/12/2026</title>
+      <link>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-768</link>
+      <description>Altera as Decisões nºs 670, de 27 de junho de 2024 e 660, de 21 de março de 2024</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-768</guid>
+      <dc:creator>Assessoria de Comunicação Social (ASCOM) - Anac</dc:creator>
+      <dc:date>2026-12-21T00:00:00.000Z</dc:date>
+      
+      <category>legislação</category> <!-- Adiciona o tipo como categoria -->
+      <content:encoded><![CDATA[
+        <p>Altera as Decisões nºs 670, de 27 de junho de 2024 e 660, de 21 de março de 2024</p>
+        
+      ]]></content:encoded>
+    </item>
     
     
     <item>
@@ -312,23 +329,6 @@
       <category>legislação</category> <!-- Adiciona o tipo como categoria -->
       <content:encoded><![CDATA[
         <p>Altera o Edital do Leilão nº 01/2026</p>
-        
-      ]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>RESOLUÇÃO Nº 818, 19/10/2026</title>
-      <link>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-818</link>
-      <description>Aprova a Emenda nº 16 ao RBAC nº 21 e altera a Resolução nº 785, de 15 de dezembro de 2025</description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-818</guid>
-      <dc:creator>Assessoria de Comunicação Social (ASCOM) - Anac</dc:creator>
-      <dc:date>2026-10-19T00:00:00.000Z</dc:date>
-      
-      <category>legislação</category> <!-- Adiciona o tipo como categoria -->
-      <content:encoded><![CDATA[
-        <p>Aprova a Emenda nº 16 ao RBAC nº 21 e altera a Resolução nº 785, de 15 de dezembro de 2025</p>
         
       ]]></content:encoded>
     </item>
