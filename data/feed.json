@@ -6,11 +6,11 @@
   "@type": "Dataset",
   "name": "Anac Feed",
   "description": "Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)",
-  "identifier": "urn:uuid:anac-feed-e8405073-d204-4681-a876-56bfc5bb2654",
+  "identifier": "urn:uuid:anac-feed-aca47bf8-5b21-41f0-9154-27c61a287b2b",
   "url": "https://www.gov.br/anac/pt-br/noticias",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "dateCreated": "2026-12-30T15:59:25.186Z",
-  "dateModified": "2026-12-30T15:59:25.186Z",
+  "dateCreated": "2026-12-30T22:00:29.141Z",
+  "dateModified": "2026-12-30T22:00:29.141Z",
   "publisher": {
     "@type": "Organization",
     "name": "Agência Nacional de Aviação Civil (Anac)",
@@ -23,7 +23,7 @@
   },
   "temporalCoverage": {
     "startDate": "2026-07-17T15:52:00.000Z",
-    "endDate": "2026-12-30T11:16:00.000Z"
+    "endDate": "2026-12-30T13:01:00.000Z"
   },
   "distribution": [
     {
@@ -33,6 +33,14 @@
     }
   ],
   "items": [
+    {
+      "@type": "Legislation",
+      "name": "RBAC 108 EMD 11",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108-emd-11-1",
+      "datePublished": "2026-12-30T13:01:00.000Z",
+      "description": "Segurança da Aviação Civil Contra Atos de Interferência Ilícita – Operador Aéreo",
+      "type": "legislação"
+    },
     {
       "@type": "Legislation",
       "name": "IS 108-001K",
@@ -47,6 +55,22 @@
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-822",
       "datePublished": "2026-12-28T00:00:00.000Z",
       "description": "Aprova a Emenda nº 11 ao RBAC nº 108",
+      "type": "legislação"
+    },
+    {
+      "@type": "Legislation",
+      "name": "RESOLUÇÃO nº 824, 28/12/2026",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-824",
+      "datePublished": "2026-12-28T00:00:00.000Z",
+      "description": "Aprova Condição Especial aplicável à operação em qualquer atitude do sistema eletrônico de comandos de voo do avião Textron Modelo 700",
+      "type": "legislação"
+    },
+    {
+      "@type": "Legislation",
+      "name": "RESOLUÇÃO nº 823, 28/12/2026",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-823",
+      "datePublished": "2026-12-28T00:00:00.000Z",
+      "description": "Fixa interpretação para o § 1º do art. 88 da Resolução nº 761, de 18 de dezembro de 2024, nos casos de sanções aplicadas, cumulativamente, antes de 1º de janeiro de 2026",
       "type": "legislação"
     },
     {
@@ -159,30 +183,6 @@
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-153-001",
       "datePublished": "2026-10-28T15:03:00.000Z",
       "description": "Critérios de movimentação no solo",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 763, 26/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-763",
-      "datePublished": "2026-10-26T00:00:00.000Z",
-      "description": "Aprova revisão extraordinária do Contrato de Concessão do Aeroporto Internacional de Fortaleza, localizado em Fortaleza (CE)",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RESOLUÇÃO Nº 819, 23/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-819",
-      "datePublished": "2026-10-23T00:00:00.000Z",
-      "description": "Altera a Resolução nº 813, de 23 de setembro de 2026",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "DECISÃO Nº 762, 22/10/2026",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-762",
-      "datePublished": "2026-10-22T00:00:00.000Z",
-      "description": "Altera o Edital do Leilão nº 01/2026",
       "type": "legislação"
     },
     {

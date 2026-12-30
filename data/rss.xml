@@ -5,10 +5,27 @@
     <link>https://www.gov.br/anac/pt-br/noticias/ultimas-noticias-1</link>
     <description>Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)</description>
     <language>pt-BR</language>
-    <pubDate>Wed, 30 Dec 2026 15:59:25 GMT</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 15:59:25 GMT</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 22:00:29 GMT</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:00:29 GMT</lastBuildDate>
     <generator>Deno Feed Generator</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    
+    
+    <item>
+      <title>RBAC 108 EMD 11</title>
+      <link>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108-emd-11-1</link>
+      <description>Segurança da Aviação Civil Contra Atos de Interferência Ilícita – Operador Aéreo</description>
+      <pubDate>Wed, 30 Dec 2026 13:01:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108-emd-11-1</guid>
+      <dc:creator>Assessoria de Comunicação Social (ASCOM) - Anac</dc:creator>
+      <dc:date>2026-12-30T13:01:00.000Z</dc:date>
+      
+      <category>legislação</category> <!-- Adiciona o tipo como categoria -->
+      <content:encoded><![CDATA[
+        <p>Segurança da Aviação Civil Contra Atos de Interferência Ilícita – Operador Aéreo</p>
+        
+      ]]></content:encoded>
+    </item>
     
     
     <item>
@@ -40,6 +57,40 @@
       <category>legislação</category> <!-- Adiciona o tipo como categoria -->
       <content:encoded><![CDATA[
         <p>Aprova a Emenda nº 11 ao RBAC nº 108</p>
+        
+      ]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>RESOLUÇÃO nº 824, 28/12/2026</title>
+      <link>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-824</link>
+      <description>Aprova Condição Especial aplicável à operação em qualquer atitude do sistema eletrônico de comandos de voo do avião Textron Modelo 700</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-824</guid>
+      <dc:creator>Assessoria de Comunicação Social (ASCOM) - Anac</dc:creator>
+      <dc:date>2026-12-28T00:00:00.000Z</dc:date>
+      
+      <category>legislação</category> <!-- Adiciona o tipo como categoria -->
+      <content:encoded><![CDATA[
+        <p>Aprova Condição Especial aplicável à operação em qualquer atitude do sistema eletrônico de comandos de voo do avião Textron Modelo 700</p>
+        
+      ]]></content:encoded>
+    </item>
+    
+    
+    <item>
+      <title>RESOLUÇÃO nº 823, 28/12/2026</title>
+      <link>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-823</link>
+      <description>Fixa interpretação para o § 1º do art. 88 da Resolução nº 761, de 18 de dezembro de 2024, nos casos de sanções aplicadas, cumulativamente, antes de 1º de janeiro de 2026</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-823</guid>
+      <dc:creator>Assessoria de Comunicação Social (ASCOM) - Anac</dc:creator>
+      <dc:date>2026-12-28T00:00:00.000Z</dc:date>
+      
+      <category>legislação</category> <!-- Adiciona o tipo como categoria -->
+      <content:encoded><![CDATA[
+        <p>Fixa interpretação para o § 1º do art. 88 da Resolução nº 761, de 18 de dezembro de 2024, nos casos de sanções aplicadas, cumulativamente, antes de 1º de janeiro de 2026</p>
         
       ]]></content:encoded>
     </item>
@@ -278,57 +329,6 @@
       <category>legislação</category> <!-- Adiciona o tipo como categoria -->
       <content:encoded><![CDATA[
         <p>Critérios de movimentação no solo</p>
-        
-      ]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>DECISÃO Nº 763, 26/10/2026</title>
-      <link>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-763</link>
-      <description>Aprova revisão extraordinária do Contrato de Concessão do Aeroporto Internacional de Fortaleza, localizado em Fortaleza (CE)</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-763</guid>
-      <dc:creator>Assessoria de Comunicação Social (ASCOM) - Anac</dc:creator>
-      <dc:date>2026-10-26T00:00:00.000Z</dc:date>
-      
-      <category>legislação</category> <!-- Adiciona o tipo como categoria -->
-      <content:encoded><![CDATA[
-        <p>Aprova revisão extraordinária do Contrato de Concessão do Aeroporto Internacional de Fortaleza, localizado em Fortaleza (CE)</p>
-        
-      ]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>RESOLUÇÃO Nº 819, 23/10/2026</title>
-      <link>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-819</link>
-      <description>Altera a Resolução nº 813, de 23 de setembro de 2026</description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-819</guid>
-      <dc:creator>Assessoria de Comunicação Social (ASCOM) - Anac</dc:creator>
-      <dc:date>2026-10-23T00:00:00.000Z</dc:date>
-      
-      <category>legislação</category> <!-- Adiciona o tipo como categoria -->
-      <content:encoded><![CDATA[
-        <p>Altera a Resolução nº 813, de 23 de setembro de 2026</p>
-        
-      ]]></content:encoded>
-    </item>
-    
-    
-    <item>
-      <title>DECISÃO Nº 762, 22/10/2026</title>
-      <link>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-762</link>
-      <description>Altera o Edital do Leilão nº 01/2026</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.anac.gov.br/assuntos/legislacao/legislacao-1/decisoes/2026/decisao-762</guid>
-      <dc:creator>Assessoria de Comunicação Social (ASCOM) - Anac</dc:creator>
-      <dc:date>2026-10-22T00:00:00.000Z</dc:date>
-      
-      <category>legislação</category> <!-- Adiciona o tipo como categoria -->
-      <content:encoded><![CDATA[
-        <p>Altera o Edital do Leilão nº 01/2026</p>
         
       ]]></content:encoded>
     </item>
