@@ -6,11 +6,11 @@
   "@type": "Dataset",
   "name": "Anac Feed",
   "description": "Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)",
-  "identifier": "urn:uuid:anac-feed-15e88062-1473-4192-9b5a-e12147997401",
+  "identifier": "urn:uuid:anac-feed-e8405073-d204-4681-a876-56bfc5bb2654",
   "url": "https://www.gov.br/anac/pt-br/noticias",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "dateCreated": "2026-12-30T05:56:45.729Z",
-  "dateModified": "2026-12-30T05:56:45.729Z",
+  "dateCreated": "2026-12-30T15:59:25.186Z",
+  "dateModified": "2026-12-30T15:59:25.186Z",
   "publisher": {
     "@type": "Organization",
     "name": "Agência Nacional de Aviação Civil (Anac)",
@@ -23,7 +23,7 @@
   },
   "temporalCoverage": {
     "startDate": "2026-07-17T15:52:00.000Z",
-    "endDate": "2026-12-21T00:00:00.000Z"
+    "endDate": "2026-12-30T11:16:00.000Z"
   },
   "distribution": [
     {
@@ -33,6 +33,22 @@
     }
   ],
   "items": [
+    {
+      "@type": "Legislation",
+      "name": "IS 108-001K",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-108-001",
+      "datePublished": "2026-12-30T11:16:00.000Z",
+      "description": "Segurança da aviação contra atos de interferência ilícita - operador aéreo",
+      "type": "legislação"
+    },
+    {
+      "@type": "Legislation",
+      "name": "RESOLUÇÃO nº 822, 28/12/2026",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-822",
+      "datePublished": "2026-12-28T00:00:00.000Z",
+      "description": "Aprova a Emenda nº 11 ao RBAC nº 108",
+      "type": "legislação"
+    },
     {
       "@type": "Legislation",
       "name": "DECISÃO Nº 768, 21/12/2026",
@@ -63,22 +79,6 @@
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucao-interna/2026/resolucao-interna-13",
       "datePublished": "2026-12-07T00:00:00.000Z",
       "description": "Estabelece critérios e procedimentos para a nomeação, designação, exoneração e dispensa de Cargos Comissionados Executivos - CCE e de Funções Comissionadas Executivas - FCE, no âmbito da ANAC",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RBAC 21 EMD 16",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21-emd-15",
-      "datePublished": "2026-12-04T11:23:00.000Z",
-      "description": "Certificação de produto e artigo aeronáuticos",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "RBAC 21 EMD 16",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21",
-      "datePublished": "2026-12-04T10:58:00.000Z",
-      "description": "Certificação de produto e artigo aeronáuticos",
       "type": "legislação"
     },
     {

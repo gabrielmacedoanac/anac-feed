@@ -4,13 +4,51 @@
   <subtitle>Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)</subtitle>
   <link href="https://www.gov.br/anac/pt-br/noticias/ultimas-noticias-1" rel="alternate"/>
   <link href="./atom.xml" rel="self"/>
-  <id>urn:uuid:anac-feed-15e88062-1473-4192-9b5a-e12147997401</id>
-  <updated>2026-12-21T00:00:00.000Z</updated>
+  <id>urn:uuid:anac-feed-e8405073-d204-4681-a876-56bfc5bb2654</id>
+  <updated>2026-12-30T11:16:00.000Z</updated>
   <author>
     <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
     <uri>https://www.gov.br/anac</uri>
   </author>
   <rights>Dados abertos para uso público</rights>
+  
+  
+  <entry>
+    <title type="html">IS 108-001K</title>
+    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-108-001" rel="alternate"/>
+    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-108-001</id>
+    <published>2026-12-30T11:16:00.000Z</published>
+    <updated>2026-12-30T11:16:00.000Z</updated>
+    <author>
+      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
+    </author>
+    <summary type="html">Segurança da aviação contra atos de interferência ilícita - operador aéreo</summary>
+    <content type="html"><![CDATA[
+      <p>Segurança da aviação contra atos de interferência ilícita - operador aéreo</p>
+      
+    ]]></content>
+    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
+    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
+  </entry>
+  
+  
+  <entry>
+    <title type="html">RESOLUÇÃO nº 822, 28/12/2026</title>
+    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-822" rel="alternate"/>
+    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/2026/resolucao-822</id>
+    <published>2026-12-28T00:00:00.000Z</published>
+    <updated>2026-12-28T00:00:00.000Z</updated>
+    <author>
+      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
+    </author>
+    <summary type="html">Aprova a Emenda nº 11 ao RBAC nº 108</summary>
+    <content type="html"><![CDATA[
+      <p>Aprova a Emenda nº 11 ao RBAC nº 108</p>
+      
+    ]]></content>
+    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
+    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
+  </entry>
   
   
   <entry>
@@ -82,44 +120,6 @@
     <summary type="html">Estabelece critérios e procedimentos para a nomeação, designação, exoneração e dispensa de Cargos Comissionados Executivos - CCE e de Funções Comissionadas Executivas - FCE, no âmbito da ANAC</summary>
     <content type="html"><![CDATA[
       <p>Estabelece critérios e procedimentos para a nomeação, designação, exoneração e dispensa de Cargos Comissionados Executivos - CCE e de Funções Comissionadas Executivas - FCE, no âmbito da ANAC</p>
-      
-    ]]></content>
-    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
-    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
-  </entry>
-  
-  
-  <entry>
-    <title type="html">RBAC 21 EMD 16</title>
-    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21-emd-15" rel="alternate"/>
-    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21-emd-15</id>
-    <published>2026-12-04T11:23:00.000Z</published>
-    <updated>2026-12-04T11:23:00.000Z</updated>
-    <author>
-      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
-    </author>
-    <summary type="html">Certificação de produto e artigo aeronáuticos</summary>
-    <content type="html"><![CDATA[
-      <p>Certificação de produto e artigo aeronáuticos</p>
-      
-    ]]></content>
-    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
-    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
-  </entry>
-  
-  
-  <entry>
-    <title type="html">RBAC 21 EMD 16</title>
-    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21" rel="alternate"/>
-    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-21</id>
-    <published>2026-12-04T10:58:00.000Z</published>
-    <updated>2026-12-04T10:58:00.000Z</updated>
-    <author>
-      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
-    </author>
-    <summary type="html">Certificação de produto e artigo aeronáuticos</summary>
-    <content type="html"><![CDATA[
-      <p>Certificação de produto e artigo aeronáuticos</p>
       
     ]]></content>
     <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
