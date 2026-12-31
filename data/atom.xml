@@ -4,8 +4,8 @@
   <subtitle>Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)</subtitle>
   <link href="https://www.gov.br/anac/pt-br/noticias/ultimas-noticias-1" rel="alternate"/>
   <link href="./atom.xml" rel="self"/>
-  <id>urn:uuid:anac-feed-939e8ac5-af14-4346-a3a1-25f1de1bb920</id>
-  <updated>2026-12-30T13:01:00.000Z</updated>
+  <id>urn:uuid:anac-feed-8cdd7e9e-ba43-455d-a474-8ba9ba1beaa1</id>
+  <updated>2026-12-31T11:57:00.000Z</updated>
   <author>
     <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
     <uri>https://www.gov.br/anac</uri>
@@ -15,10 +15,29 @@
   
   <entry>
     <title type="html">RBAC 108 EMD 11</title>
+    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108" rel="alternate"/>
+    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108</id>
+    <published>2026-12-31T11:57:00.000Z</published>
+    <updated>2026-12-31T11:57:00.000Z</updated>
+    <author>
+      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
+    </author>
+    <summary type="html">Segurança da Aviação Civil Contra Atos de Interferência Ilícita – Operador Aéreo</summary>
+    <content type="html"><![CDATA[
+      <p>Segurança da Aviação Civil Contra Atos de Interferência Ilícita – Operador Aéreo</p>
+      
+    ]]></content>
+    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
+    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
+  </entry>
+  
+  
+  <entry>
+    <title type="html">RBAC 108 EMD 11</title>
     <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108-emd-11-1" rel="alternate"/>
     <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108-emd-11-1</id>
-    <published>2026-12-30T13:01:00.000Z</published>
-    <updated>2026-12-30T13:01:00.000Z</updated>
+    <published>2026-12-31T11:48:00.000Z</published>
+    <updated>2026-12-31T11:48:00.000Z</updated>
     <author>
       <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
     </author>
@@ -36,8 +55,8 @@
     <title type="html">IS 108-001K</title>
     <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-108-001" rel="alternate"/>
     <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-108-001</id>
-    <published>2026-12-30T11:16:00.000Z</published>
-    <updated>2026-12-30T11:16:00.000Z</updated>
+    <published>2026-12-31T09:58:00.000Z</published>
+    <updated>2026-12-31T09:58:00.000Z</updated>
     <author>
       <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
     </author>
@@ -291,25 +310,6 @@
     <summary type="html">Orientações para os procedimentos de Notificação de Ocorrências com Artigos Perigosos (NOAP) e de Notificação de Condições Latentes com Artigos Perigosos (NOCLAP)</summary>
     <content type="html"><![CDATA[
       <p>Orientações para os procedimentos de Notificação de Ocorrências com Artigos Perigosos (NOAP) e de Notificação de Condições Latentes com Artigos Perigosos (NOCLAP)</p>
-      
-    ]]></content>
-    <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>
-    <category term="legislação"/> <!-- Adiciona o tipo como categoria -->
-  </entry>
-  
-  
-  <entry>
-    <title type="html">IS 107-001N</title>
-    <link href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-107-001n" rel="alternate"/>
-    <id>https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-107-001n</id>
-    <published>2026-10-29T10:59:00.000Z</published>
-    <updated>2026-10-29T10:59:00.000Z</updated>
-    <author>
-      <name>Assessoria de Comunicação Social (ASCOM) - Anac</name>
-    </author>
-    <summary type="html">Segurança da aviação contra atos de interferência ilícita - operador de aeródromo</summary>
-    <content type="html"><![CDATA[
-      <p>Segurança da aviação contra atos de interferência ilícita - operador de aeródromo</p>
       
     ]]></content>
     <dc:publisher>Agência Nacional de Aviação Civil (Anac)</dc:publisher>

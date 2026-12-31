@@ -6,11 +6,11 @@
   "@type": "Dataset",
   "name": "Anac Feed",
   "description": "Feed com notícias, vídeos e legislações (atos normativos) coletados das publicações da Agência Nacional de Aviação Civil (Anac)",
-  "identifier": "urn:uuid:anac-feed-939e8ac5-af14-4346-a3a1-25f1de1bb920",
+  "identifier": "urn:uuid:anac-feed-8cdd7e9e-ba43-455d-a474-8ba9ba1beaa1",
   "url": "https://www.gov.br/anac/pt-br/noticias",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "dateCreated": "2026-12-31T05:58:51.578Z",
-  "dateModified": "2026-12-31T05:58:51.578Z",
+  "dateCreated": "2026-12-31T16:18:24.307Z",
+  "dateModified": "2026-12-31T16:18:24.307Z",
   "publisher": {
     "@type": "Organization",
     "name": "Agência Nacional de Aviação Civil (Anac)",
@@ -23,7 +23,7 @@
   },
   "temporalCoverage": {
     "startDate": "2026-07-17T15:52:00.000Z",
-    "endDate": "2026-12-30T13:01:00.000Z"
+    "endDate": "2026-12-31T11:57:00.000Z"
   },
   "distribution": [
     {
@@ -36,8 +36,16 @@
     {
       "@type": "Legislation",
       "name": "RBAC 108 EMD 11",
+      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108",
+      "datePublished": "2026-12-31T11:57:00.000Z",
+      "description": "Segurança da Aviação Civil Contra Atos de Interferência Ilícita – Operador Aéreo",
+      "type": "legislação"
+    },
+    {
+      "@type": "Legislation",
+      "name": "RBAC 108 EMD 11",
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-108-emd-11-1",
-      "datePublished": "2026-12-30T13:01:00.000Z",
+      "datePublished": "2026-12-31T11:48:00.000Z",
       "description": "Segurança da Aviação Civil Contra Atos de Interferência Ilícita – Operador Aéreo",
       "type": "legislação"
     },
@@ -45,7 +53,7 @@
       "@type": "Legislation",
       "name": "IS 108-001K",
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-108-001",
-      "datePublished": "2026-12-30T11:16:00.000Z",
+      "datePublished": "2026-12-31T09:58:00.000Z",
       "description": "Segurança da aviação contra atos de interferência ilícita - operador aéreo",
       "type": "legislação"
     },
@@ -151,14 +159,6 @@
       "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-175-005",
       "datePublished": "2026-11-04T11:22:00.000Z",
       "description": "Orientações para os procedimentos de Notificação de Ocorrências com Artigos Perigosos (NOAP) e de Notificação de Condições Latentes com Artigos Perigosos (NOCLAP)",
-      "type": "legislação"
-    },
-    {
-      "@type": "Legislation",
-      "name": "IS 107-001N",
-      "url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/iac-e-is/is/is-107-001n",
-      "datePublished": "2026-10-29T10:59:00.000Z",
-      "description": "Segurança da aviação contra atos de interferência ilícita - operador de aeródromo",
       "type": "legislação"
     },
     {
